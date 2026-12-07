@@ -160697,6 +160697,7 @@ Date,Rate,Currency,Frequency,Source,Country code,Country
 2026-09-30,19.5964285714286,ZMW,M,IMF,ZM,Zambia
 2026-09-30,26.7965,ZWG,M,IMF,ZW,Zimbabwe
 2026-10-31,3.6725,AED,M,IMF,AE,United Arab Emirates
+2026-10-31,81.16,ALL,M,IMF,AL,Albania
 2026-10-31,360.14,AMD,M,IMF,AM,"Armenia, Republic of"
 2026-10-31,1.79,ANG,M,IMF,1C_355,Curaçao and Sint Maarten
 2026-10-31,1529.5,ARS,M,IMF,AR,Argentina
@@ -160822,3 +160823,37 @@ Date,Rate,Currency,Frequency,Source,Country code,Country
 2026-10-31,16.62295,ZAR,M,IMF,NA,Namibia
 2026-10-31,16.6693059734458,ZAR,M,IMF,ZA,South Africa
 2026-10-31,20.2296785714286,ZMW,M,IMF,ZM,Zambia
+2026-11-30,3.6725,AED,M,IMF,AE,United Arab Emirates
+2026-11-30,81.89,ALL,M,IMF,AL,Albania
+2026-11-30,1.79,ANG,M,IMF,1C_355,Curaçao and Sint Maarten
+2026-11-30,1.79,AWG,M,IMF,AW,"Aruba, Kingdom of the Netherlands"
+2026-11-30,2,BBD,M,IMF,BB,Barbados
+2026-11-30,0.376,BHD,M,IMF,BH,"Bahrain, Kingdom of"
+2026-11-30,1,BMD,M,IMF,BM,Bermuda
+2026-11-30,1,BSD,M,IMF,BS,"Bahamas, The"
+2026-11-30,2,BZD,M,IMF,BZ,Belize
+2026-11-30,177.721,DJF,M,IMF,DJ,Djibouti
+2026-11-30,15.075,ERN,M,IMF,ER,"Eritrea, The State of"
+2026-11-30,0.71,JOD,M,IMF,JO,Jordan
+2026-11-30,0.83333,KYD,M,IMF,KY,Cayman Islands
+2026-11-30,0.3845,OMR,M,IMF,OM,Oman
+2026-11-30,3.64,QAR,M,IMF,QA,Qatar
+2026-11-30,3.75,SAR,M,IMF,SA,Saudi Arabia
+2026-11-30,1,USD,M,IMF,EC,Ecuador
+2026-11-30,1,USD,M,IMF,FM,"Micronesia, Federated States of"
+2026-11-30,1,USD,M,IMF,PA,Panama
+2026-11-30,1,USD,M,IMF,PW,"Palau, Republic of"
+2026-11-30,1,USD,M,IMF,SV,El Salvador
+2026-11-30,1,USD,M,IMF,TL,"Timor-Leste, Democratic Republic of"
+2026-11-30,1,USD,M,IMF,US,United States
+2026-11-30,2.7,XCD,M,IMF,5Y,Eastern Caribbean Currency Union (ECCU)
+2026-11-30,2.7,XCD,M,IMF,AG,Antigua and Barbuda
+2026-11-30,2.7,XCD,M,IMF,AI,"Anguilla, United Kingdom-British Overseas Territory"
+2026-11-30,2.7,XCD,M,IMF,DM,Dominica
+2026-11-30,2.7,XCD,M,IMF,GD,Grenada
+2026-11-30,2.7,XCD,M,IMF,KN,St. Kitts and Nevis
+2026-11-30,2.7,XCD,M,IMF,LC,St. Lucia
+2026-11-30,2.7,XCD,M,IMF,MS,"Montserrat, United Kingdom-British Overseas Territory"
+2026-11-30,2.7,XCD,M,IMF,VC,St. Vincent and the Grenadines
+2026-11-30,1.79,XCG,M,IMF,CW,"Curaçao, Kingdom of the Netherlands"
+2026-11-30,1.79,XCG,M,IMF,SX,"Sint Maarten, Kingdom of the Netherlands"
