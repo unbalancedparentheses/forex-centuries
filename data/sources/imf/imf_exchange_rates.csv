@@ -160715,6 +160715,7 @@ Date,Rate,Currency,Frequency,Source,Country code,Country
 2026-10-31,5.4206,BRL,M,IMF,BR,Brazil
 2026-10-31,1,BSD,M,IMF,BS,"Bahamas, The"
 2026-10-31,95.2492,BTN,M,IMF,BT,Bhutan
+2026-10-31,13.4516,BWP,M,IMF,BW,Botswana
 2026-10-31,2,BZD,M,IMF,BZ,Belize
 2026-10-31,1.396,CAD,M,IMF,CA,Canada
 2026-10-31,0.82046,CHF,M,IMF,CH,Switzerland
@@ -160768,7 +160769,9 @@ Date,Rate,Currency,Frequency,Source,Country code,Country
 2026-10-31,0.3845,OMR,M,IMF,OM,Oman
 2026-10-31,3.455,PEN,M,IMF,PE,Peru
 2026-10-31,63.852,PHP,M,IMF,PH,Philippines
+2026-10-31,276.67055,PKR,M,IMF,PK,Pakistan
 2026-10-31,3.9251,PLN,M,IMF,PL,"Poland, Republic of"
+2026-10-31,5919.69,PYG,M,IMF,PY,Paraguay
 2026-10-31,3.64,QAR,M,IMF,QA,Qatar
 2026-10-31,4.7698,RON,M,IMF,RO,Romania
 2026-10-31,105.056,RSD,M,IMF,RS,"Serbia, Republic of"
@@ -160830,15 +160833,50 @@ Date,Rate,Currency,Frequency,Source,Country code,Country
 2026-11-30,2,BBD,M,IMF,BB,Barbados
 2026-11-30,0.376,BHD,M,IMF,BH,"Bahrain, Kingdom of"
 2026-11-30,1,BMD,M,IMF,BM,Bermuda
+2026-11-30,1.2907,BND,M,IMF,BN,Brunei Darussalam
+2026-11-30,5.5495,BRL,M,IMF,BR,Brazil
 2026-11-30,1,BSD,M,IMF,BS,"Bahamas, The"
+2026-11-30,92.5699,BTN,M,IMF,BT,Bhutan
+2026-11-30,13.8524,BWP,M,IMF,BW,Botswana
 2026-11-30,2,BZD,M,IMF,BZ,Belize
+2026-11-30,1.4275,CAD,M,IMF,CA,Canada
+2026-11-30,0.83869,CHF,M,IMF,CH,Switzerland
+2026-11-30,0.83869,CHF,M,IMF,LI,"Liechtenstein, Principality of"
+2026-11-30,1033.62,CLP,M,IMF,CL,Chile
+2026-11-30,6.6532,CNY,M,IMF,CN,"China, People's Republic of"
+2026-11-30,22.404,CZK,M,IMF,CZ,Czech Republic
 2026-11-30,177.721,DJF,M,IMF,DJ,Djibouti
+2026-11-30,6.8603,DKK,M,IMF,DK,Denmark
+2026-11-30,137.0967,DZD,M,IMF,DZ,Algeria
 2026-11-30,15.075,ERN,M,IMF,ER,"Eritrea, The State of"
+2026-11-30,0.7654916370038657,GBP,M,IMF,GB,United Kingdom
+2026-11-30,0.7654916370038657,GBP,M,IMF,GG,Guernsey
+2026-11-30,0.7654916370038657,GBP,M,IMF,IM,Isle of Man
+2026-11-30,0.7654916370038657,GBP,M,IMF,JE,Jersey
+2026-11-30,0.7654916370038657,GIP,M,IMF,GI,Gibraltar
+2026-11-30,3.315,ILS,M,IMF,IL,Israel
+2026-11-30,92.5699,INR,M,IMF,IN,India
 2026-11-30,0.71,JOD,M,IMF,JO,Jordan
+2026-11-30,159.5,JPY,M,IMF,JP,Japan
+2026-11-30,1341.1,KRW,M,IMF,KR,"Korea, Republic of"
+2026-11-30,0.309,KWD,M,IMF,KW,Kuwait
 2026-11-30,0.83333,KYD,M,IMF,KY,Cayman Islands
+2026-11-30,3610.56,MNT,M,IMF,MN,Mongolia
+2026-11-30,47.4831,MUR,M,IMF,MU,Mauritius
+2026-11-30,19.7268,MXN,M,IMF,MX,Mexico
+2026-11-30,4.1235,MYR,M,IMF,MY,Malaysia
+2026-11-30,9.8343,NOK,M,IMF,NO,Norway
+2026-11-30,1.832340815391663,NZD,M,IMF,NZ,New Zealand
 2026-11-30,0.3845,OMR,M,IMF,OM,Oman
+2026-11-30,3.47,PEN,M,IMF,PE,Peru
+2026-11-30,63.782,PHP,M,IMF,PH,Philippines
+2026-11-30,4.1031,PLN,M,IMF,PL,"Poland, Republic of"
 2026-11-30,3.64,QAR,M,IMF,QA,Qatar
 2026-11-30,3.75,SAR,M,IMF,SA,Saudi Arabia
+2026-11-30,10.31026,SEK,M,IMF,SE,Sweden
+2026-11-30,1.2907,SGD,M,IMF,SG,Singapore
+2026-11-30,33.858,THB,M,IMF,TH,Thailand
+2026-11-30,6.7496,TTD,M,IMF,TT,Trinidad and Tobago
 2026-11-30,1,USD,M,IMF,EC,Ecuador
 2026-11-30,1,USD,M,IMF,FM,"Micronesia, Federated States of"
 2026-11-30,1,USD,M,IMF,PA,Panama
@@ -160846,6 +160884,7 @@ Date,Rate,Currency,Frequency,Source,Country code,Country
 2026-11-30,1,USD,M,IMF,SV,El Salvador
 2026-11-30,1,USD,M,IMF,TL,"Timor-Leste, Democratic Republic of"
 2026-11-30,1,USD,M,IMF,US,United States
+2026-11-30,40.784,UYU,M,IMF,UY,Uruguay
 2026-11-30,2.7,XCD,M,IMF,5Y,Eastern Caribbean Currency Union (ECCU)
 2026-11-30,2.7,XCD,M,IMF,AG,Antigua and Barbuda
 2026-11-30,2.7,XCD,M,IMF,AI,"Anguilla, United Kingdom-British Overseas Territory"
@@ -160857,3 +160896,4 @@ Date,Rate,Currency,Frequency,Source,Country code,Country
 2026-11-30,2.7,XCD,M,IMF,VC,St. Vincent and the Grenadines
 2026-11-30,1.79,XCG,M,IMF,CW,"Curaçao, Kingdom of the Netherlands"
 2026-11-30,1.79,XCG,M,IMF,SX,"Sint Maarten, Kingdom of the Netherlands"
+2026-11-30,0.7457419999999999,XDR,M,IMF,XDR,IMF Special Drawing Rights
